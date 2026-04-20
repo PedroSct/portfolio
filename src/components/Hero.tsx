@@ -70,8 +70,8 @@ export default function Hero() {
             </Link>
 
             <a 
-                href="/cv_pedro_scoton.pdf"
-                download="CV_Pedro_Scoton.pdf"
+                href="/CV.pdf"
+                download="CV.pdf"
                 className="flex items-center gap-2 px-8 py-3 border border-white/20 bg-white/5 text-white rounded-full font-medium hover:bg-white/10 hover:border-white/40 transition-all backdrop-blur-sm"
             >
                 <Download size={18} />
