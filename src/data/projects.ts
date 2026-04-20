@@ -26,13 +26,13 @@ export const projectsData: Project[] = [
   },
   {
     id: "3",
-    title: "Portfolio V1",
+    title: "File Type Identifier",
     description: {
-      pt: "Este portfólio! Construído com Next.js 16 e Tailwind, focado em performance, acessibilidade e arquitetura limpa.",
-      en: "This portfolio! Built with Next.js 16 and Tailwind, focused on performance, accessibility, and clean architecture."
+      pt: "Ferramenta desenvolvida em Python que utiliza análise de Magic Bytes para identificação forense de arquivos, detectando extensões falsas e cabeçalhos manipulados.",
+      en: "Python-based tool utilizing Magic Bytes analysis for forensic file identification, detecting spoofed extensions and manipulated headers."
     },
-    technologies: ["Next.js", "Tailwind", "Framer Motion"],
-    githubUrl: "https://github.com/seuuser/portfolio",
+    technologies: ["Python", "Binary Analysis", "Forensics", "CyberSec"],
+    githubUrl: "https://github.com/PedroSct/file-type-identifier",
     featured: true
   }
 ];
